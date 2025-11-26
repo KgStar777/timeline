@@ -27,6 +27,12 @@ npm start
 npm run build
 ```
 
+### Запуск в development режиме
+```sh
+npm dun dev
+```
+
+
 ## Структура проекта
 - **src/** – исходный код проекта
   - **components/** – компоненты React
