@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "CommonJS",
+    "jsx": "react-jsx",
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+        "baseUrl": "src",
+    "paths": {
+      "@/*": ["*"]
+    }
+    // "baseUrl": "/",
+    // "paths": {
+    //   "@/*": ["*"],
+    //   "@/components": ["/components"],
+    //   "@/context": ["/context"],
+    //   "@/types": ["/types"],
+    //   "@/data": ["/data"],
+    //   "@/styles": ["/styles"]
+    // }
+  },
+  "include": ["src"]
+}
